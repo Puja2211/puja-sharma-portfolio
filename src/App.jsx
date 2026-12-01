@@ -128,7 +128,7 @@ function App() {
             <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
             <a className="button button-ghost" href={profile.resume} download><Download size={17}/> Download resume</a>
           </div>
-          <div className="hero-meta"><span><MapPin size={15}/> {profile.location}</span><span className="meta-divider"/><span>6+ years in software development</span></div>
+          <div className="hero-meta"><span><MapPin size={15}/> {profile.location}</span><span className="meta-divider"/><span>7+ years in software development</span></div>
         </motion.div>
         <motion.div className="hero-visual" initial={{opacity:0, scale:.94}} animate={{opacity:1, scale:1}} transition={{duration:.8, delay:.15}}>
           <div className="orbit orbit-a"/><div className="orbit orbit-b"/>
@@ -145,13 +145,13 @@ function App() {
         </motion.div>
       </section>
 
-      <section className="trust-strip"><div><strong>6+</strong><span>Years of experience</span></div><div><strong>Full stack</strong><span>Frontend to backend</span></div><div><strong>API</strong><span>Integration & development</span></div><div><strong>Cloud</strong><span>Storage integrations</span></div></section>
+      <section className="trust-strip"><div><strong>7+</strong><span>Years of experience</span></div><div><strong>Full stack</strong><span>Frontend to backend</span></div><div><strong>API</strong><span>Integration & development</span></div><div><strong>Cloud</strong><span>Storage integrations</span></div></section>
 
       <section className="section-wrap section-block" id="about">
         <SectionHeading eyebrow="01 / ABOUT ME" title="Developer by craft."
         subtitle="Problem-solver by nature."  text="I enjoy turning requirements into reliable, easy-to-use software."/>
         <div className="about-grid">
-          <div className="about-main"><p className="large-copy">I’m a software developer with <span className="accent">6+ years of experience</span> working across frontend and backend development.</p><p>My experience includes developing PHP and Laravel applications, building responsive interfaces with React and Vue, creating RESTful APIs, working with relational databases, and integrating third-party services such as PayPal and Stripe.</p><p>I value readable code, thoughtful user experiences, practical problem-solving and collaboration with product and engineering teams.</p></div>
+          <div className="about-main"><p className="large-copy">I’m a software developer with <span className="accent">7+ years of experience</span> working across frontend and backend development.</p><p>My experience includes developing PHP and Laravel applications, building responsive interfaces with React and Vue, creating RESTful APIs, working with relational databases, and integrating third-party services such as PayPal and Stripe.</p><p>I value readable code, thoughtful user experiences, practical problem-solving and collaboration with product and engineering teams.</p></div>
           <div className="about-note"><div className="note-icon"><BriefcaseBusiness/></div><h3>What I bring</h3><ul><li><CheckCircle2/> End-to-end web application development</li><li><CheckCircle2/> Frontend and REST API integration</li><li><CheckCircle2/> Database-driven application features</li><li><CheckCircle2/> Payment and cloud storage integrations</li></ul></div>
         </div>
       </section>
